@@ -895,6 +895,10 @@
     {
       "date": "2026-11-27",
       "close": 1102000.0
+    },
+    {
+      "date": "2026-11-30",
+      "close": 1202000.0
     }
   ],
   "predictions": [
@@ -2082,6 +2086,18 @@
       "score": -41.16,
       "conviction": "High",
       "confidence_pct": 68.5,
+      "actual": "UP",
+      "actual_return_pct": 8.29,
+      "correct": false
+    },
+    {
+      "as_of": "2026-11-30T03:35:43.586548+00:00",
+      "target_date": "2026-12-01",
+      "prev_close": 1202000.0,
+      "call": "UP",
+      "score": 72.7,
+      "conviction": "High",
+      "confidence_pct": 72.0,
       "actual": null,
       "actual_return_pct": null,
       "correct": null
