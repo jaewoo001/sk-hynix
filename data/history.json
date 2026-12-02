@@ -2107,13 +2107,13 @@
       "correct": true
     },
     {
-      "as_of": "2026-12-01T11:00:52.878658+00:00",
+      "as_of": "2026-12-02T17:40:12.995607+00:00",
       "target_date": "2026-12-02",
       "prev_close": 1260000.0,
-      "call": "UP",
-      "score": 76.29,
-      "conviction": "High",
-      "confidence_pct": 72.0,
+      "call": "NEUTRAL",
+      "score": 12.79,
+      "conviction": "Low",
+      "confidence_pct": 55.8,
       "actual": null,
       "actual_return_pct": null,
       "correct": null
