@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-12-10T10:33:55.392488+00:00",
+  "target_date": "2026-12-11",
+  "last_session_date": "2026-12-10",
+  "hynix_prev_close": 1268000.0,
+  "last_session_return_pct": 3.17,
+  "sox_pct": 3.29,
+  "mu_pct": 11.11,
+  "nvda_pct": null,
+  "nasdaq_pct": 0.16,
+  "vix_pct": 3.91,
+  "usdkrw": 1321.24,
+  "usdkrw_pct": 0.3,
+  "news_sentiment": 0.49,
+  "news_note": "키워드 스캔: 호재 47건 · 악재 16건 (다매체 제목 191개)",
+  "foreign_flow_signal": null,
+  "foreign_flow_note": null,
+  "data_sources": [
+    "yfinance + Google News RSS (multi-outlet) + pykrx(외국인 수급)"
+  ]
+}
