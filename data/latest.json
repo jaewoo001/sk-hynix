@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-10T10:33:55.411738Z",
-  "target_date": "2026-12-11",
+  "generated": "2026-12-11T11:39:00.889014Z",
+  "target_date": "2026-12-14",
   "stock": "SK Hynix (KRX:000660)",
-  "prev_close": 1268000.0,
+  "prev_close": 1165000.0,
   "inputs": {
-    "as_of": "2026-12-10T10:33:55.392488+00:00",
-    "target_date": "2026-12-11",
-    "last_session_date": "2026-12-10",
-    "hynix_prev_close": 1268000.0,
-    "last_session_return_pct": 3.17,
-    "sox_pct": 3.29,
-    "mu_pct": 11.11,
+    "as_of": "2026-12-11T11:39:00.861356+00:00",
+    "target_date": "2026-12-14",
+    "last_session_date": "2026-12-11",
+    "hynix_prev_close": 1165000.0,
+    "last_session_return_pct": -8.12,
+    "sox_pct": -4.69,
+    "mu_pct": -3.97,
     "nvda_pct": null,
-    "nasdaq_pct": 0.16,
-    "vix_pct": 3.91,
-    "usdkrw": 1321.24,
-    "usdkrw_pct": 0.3,
-    "news_sentiment": 0.49,
-    "news_note": "\ud0a4\uc6cc\ub4dc \uc2a4\uce94: \ud638\uc7ac 47\uac74 \u00b7 \uc545\uc7ac 16\uac74 (\ub2e4\ub9e4\uccb4 \uc81c\ubaa9 191\uac1c)",
+    "nasdaq_pct": -3.03,
+    "vix_pct": -2.21,
+    "usdkrw": 1324.08,
+    "usdkrw_pct": 0.53,
+    "news_sentiment": 0.26,
+    "news_note": "\ud0a4\uc6cc\ub4dc \uc2a4\uce94: \ud638\uc7ac 44\uac74 \u00b7 \uc545\uc7ac 26\uac74 (\ub2e4\ub9e4\uccb4 \uc81c\ubaa9 190\uac1c)",
     "foreign_flow_signal": null,
     "foreign_flow_note": null,
     "data_sources": [
@@ -25,8 +25,8 @@
     ]
   },
   "result": {
-    "score": 55.09,
-    "call": "UP",
+    "score": -57.25,
+    "call": "DOWN",
     "conviction": "High",
     "confidence_pct": 72.0,
     "breakdown": [
@@ -34,49 +34,49 @@
         "factor": "us_semis",
         "weight": 39.1,
         "active": true,
-        "sub": 1.0,
-        "contribution": 39.13,
-        "note": "semis avg +7.98% (MU 11.11, SOX 3.29)"
+        "sub": -1.0,
+        "contribution": -39.13,
+        "note": "semis avg -4.26% (MU -3.97, SOX -4.69)"
       },
       {
         "factor": "us_broad",
         "weight": 13.0,
         "active": true,
-        "sub": 0.042,
-        "contribution": 0.54,
-        "note": "Nasdaq +0.16%, VIX +3.9%"
+        "sub": -0.963,
+        "contribution": -12.56,
+        "note": "Nasdaq -3.03%, VIX -2.2%"
       },
       {
         "factor": "momentum",
         "weight": 13.0,
         "active": true,
-        "sub": 0.396,
-        "contribution": 5.17,
-        "note": "last move +3.17% (trend +0.40, reversion +0.00)"
+        "sub": -0.1,
+        "contribution": -1.3,
+        "note": "last move -8.12% (trend -0.50, reversion +0.40)"
       },
       {
         "factor": "fx",
         "weight": 8.7,
         "active": true,
-        "sub": -0.429,
-        "contribution": -3.73,
-        "note": "USD/KRW +0.30% (won weaker -> risk-off)"
+        "sub": -0.757,
+        "contribution": -6.58,
+        "note": "USD/KRW +0.53% (won weaker -> risk-off)"
       },
       {
         "factor": "technicals",
         "weight": 10.9,
         "active": true,
-        "sub": 0.6,
-        "contribution": 6.52,
-        "note": "px vs MA20 +7.0%, RSI 60"
+        "sub": -0.149,
+        "contribution": -1.62,
+        "note": "px vs MA20 -1.2%, RSI 57"
       },
       {
         "factor": "news",
         "weight": 15.2,
         "active": true,
-        "sub": 0.49,
-        "contribution": 7.46,
-        "note": "\ud0a4\uc6cc\ub4dc \uc2a4\uce94: \ud638\uc7ac 47\uac74 \u00b7 \uc545\uc7ac 16\uac74 (\ub2e4\ub9e4\uccb4 \uc81c\ubaa9 191\uac1c)"
+        "sub": 0.26,
+        "contribution": 3.96,
+        "note": "\ud0a4\uc6cc\ub4dc \uc2a4\uce94: \ud638\uc7ac 44\uac74 \u00b7 \uc545\uc7ac 26\uac74 (\ub2e4\ub9e4\uccb4 \uc81c\ubaa9 190\uac1c)"
       },
       {
         "factor": "foreign_flows",
@@ -89,23 +89,11 @@
     ]
   },
   "accuracy": {
-    "graded": 81,
+    "graded": 82,
     "hits": 42,
-    "hit_rate": 51.9
+    "hit_rate": 51.2
   },
   "recent": [
-    {
-      "as_of": "2026-10-29T01:54:47.323411+00:00",
-      "target_date": "2026-10-30",
-      "prev_close": 1502000.0,
-      "call": "UP",
-      "score": 54.27,
-      "conviction": "High",
-      "confidence_pct": 72.0,
-      "actual": "DOWN",
-      "actual_return_pct": -8.26,
-      "correct": false
-    },
     {
       "as_of": "2026-10-30T02:03:13.916822+00:00",
       "target_date": "2026-11-02",
@@ -448,6 +436,18 @@
       "prev_close": 1268000.0,
       "call": "UP",
       "score": 55.09,
+      "conviction": "High",
+      "confidence_pct": 72.0,
+      "actual": "DOWN",
+      "actual_return_pct": -8.12,
+      "correct": false
+    },
+    {
+      "as_of": "2026-12-11T11:39:00.861356+00:00",
+      "target_date": "2026-12-14",
+      "prev_close": 1165000.0,
+      "call": "DOWN",
+      "score": -57.25,
       "conviction": "High",
       "confidence_pct": 72.0,
       "actual": null,
