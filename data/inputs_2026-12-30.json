@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-12-29T04:18:06.633719+00:00",
+  "target_date": "2026-12-30",
+  "last_session_date": "2026-12-29",
+  "hynix_prev_close": 1165500.0,
+  "last_session_return_pct": 2.78,
+  "sox_pct": 0.84,
+  "mu_pct": -1.81,
+  "nvda_pct": null,
+  "nasdaq_pct": -0.38,
+  "vix_pct": 4.12,
+  "usdkrw": 1332.18,
+  "usdkrw_pct": -0.08,
+  "news_sentiment": 0.67,
+  "news_note": "키워드 스캔: 호재 61건 · 악재 12건 (다매체 제목 190개)",
+  "foreign_flow_signal": 0.26,
+  "foreign_flow_note": "전일 외국인 순매수 +4,615억 · 최근 3일 +4,184억",
+  "data_sources": [
+    "yfinance + Google News RSS (multi-outlet) + pykrx(외국인 수급)"
+  ]
+}
