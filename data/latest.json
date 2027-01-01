@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-31T02:52:25.916436Z",
+  "generated": "2027-01-01T02:58:46.447097Z",
   "target_date": "2026-12-31",
   "stock": "SK Hynix (KRX:000660)",
   "prev_close": 1124000.0,
   "inputs": {
-    "as_of": "2026-12-31T02:52:25.890113+00:00",
+    "as_of": "2027-01-01T02:58:46.422076+00:00",
     "target_date": "2026-12-31",
     "last_session_date": "2026-12-30",
     "hynix_prev_close": 1124000.0,
     "last_session_return_pct": -2.85,
-    "sox_pct": -1.49,
-    "mu_pct": -1.98,
+    "sox_pct": -1.6,
+    "mu_pct": -2.61,
     "nvda_pct": null,
-    "nasdaq_pct": -0.83,
-    "vix_pct": 8.17,
-    "usdkrw": 1330.96,
-    "usdkrw_pct": 0.03,
-    "news_sentiment": 0.64,
-    "news_note": "\ud0a4\uc6cc\ub4dc \uc2a4\uce94: \ud638\uc7ac 60\uac74 \u00b7 \uc545\uc7ac 13\uac74 (\ub2e4\ub9e4\uccb4 \uc81c\ubaa9 192\uac1c)",
+    "nasdaq_pct": -0.96,
+    "vix_pct": 5.17,
+    "usdkrw": 1333.61,
+    "usdkrw_pct": 0.23,
+    "news_sentiment": 0.69,
+    "news_note": "\ud0a4\uc6cc\ub4dc \uc2a4\uce94: \ud638\uc7ac 54\uac74 \u00b7 \uc545\uc7ac 10\uac74 (\ub2e4\ub9e4\uccb4 \uc81c\ubaa9 191\uac1c)",
     "foreign_flow_signal": 0.08,
     "foreign_flow_note": "\uc804\uc77c \uc678\uad6d\uc778 \uc21c\ub9e4\uc218 +58\uc5b5 \u00b7 \ucd5c\uadfc 3\uc77c +1,260\uc5b5",
     "data_sources": [
@@ -25,26 +25,26 @@
     ]
   },
   "result": {
-    "score": -41.4,
+    "score": -47.32,
     "call": "DOWN",
     "conviction": "High",
-    "confidence_pct": 68.6,
+    "confidence_pct": 71.3,
     "breakdown": [
       {
         "factor": "us_semis",
         "weight": 36.0,
         "active": true,
-        "sub": -0.892,
-        "contribution": -32.11,
-        "note": "semis avg -1.78% (MU -1.98, SOX -1.49)"
+        "sub": -1.0,
+        "contribution": -36.0,
+        "note": "semis avg -2.21% (MU -2.61, SOX -1.6)"
       },
       {
         "factor": "us_broad",
         "weight": 12.0,
         "active": true,
-        "sub": -0.69,
-        "contribution": -8.27,
-        "note": "Nasdaq -0.83%, VIX +8.2%"
+        "sub": -0.726,
+        "contribution": -8.71,
+        "note": "Nasdaq -0.96%, VIX +5.2%"
       },
       {
         "factor": "momentum",
@@ -58,9 +58,9 @@
         "factor": "fx",
         "weight": 8.0,
         "active": true,
-        "sub": -0.043,
-        "contribution": -0.34,
-        "note": "USD/KRW +0.03% (won weaker -> risk-off)"
+        "sub": -0.329,
+        "contribution": -2.63,
+        "note": "USD/KRW +0.23% (won weaker -> risk-off)"
       },
       {
         "factor": "technicals",
@@ -74,9 +74,9 @@
         "factor": "news",
         "weight": 14.0,
         "active": true,
-        "sub": 0.64,
-        "contribution": 8.96,
-        "note": "\ud0a4\uc6cc\ub4dc \uc2a4\uce94: \ud638\uc7ac 60\uac74 \u00b7 \uc545\uc7ac 13\uac74 (\ub2e4\ub9e4\uccb4 \uc81c\ubaa9 192\uac1c)"
+        "sub": 0.69,
+        "contribution": 9.66,
+        "note": "\ud0a4\uc6cc\ub4dc \uc2a4\uce94: \ud638\uc7ac 54\uac74 \u00b7 \uc545\uc7ac 10\uac74 (\ub2e4\ub9e4\uccb4 \uc81c\ubaa9 191\uac1c)"
       },
       {
         "factor": "foreign_flows",
@@ -443,13 +443,13 @@
       "correct": null
     },
     {
-      "as_of": "2026-12-31T02:52:25.890113+00:00",
+      "as_of": "2027-01-01T02:58:46.422076+00:00",
       "target_date": "2026-12-31",
       "prev_close": 1124000.0,
       "call": "DOWN",
-      "score": -41.4,
+      "score": -47.32,
       "conviction": "High",
-      "confidence_pct": 68.6,
+      "confidence_pct": 71.3,
       "actual": null,
       "actual_return_pct": null,
       "correct": null

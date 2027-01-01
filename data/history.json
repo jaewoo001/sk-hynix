@@ -2415,13 +2415,13 @@
       "correct": null
     },
     {
-      "as_of": "2026-12-31T02:52:25.890113+00:00",
+      "as_of": "2027-01-01T02:58:46.422076+00:00",
       "target_date": "2026-12-31",
       "prev_close": 1124000.0,
       "call": "DOWN",
-      "score": -41.4,
+      "score": -47.32,
       "conviction": "High",
-      "confidence_pct": 68.6,
+      "confidence_pct": 71.3,
       "actual": null,
       "actual_return_pct": null,
       "correct": null
